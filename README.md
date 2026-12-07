@@ -2,9 +2,9 @@
 
 Multi-objective adaptive sampling (MOAS) for molecular dynamics, with GROMACS.
 
-**Data and software (JCTC / JCIM):** see [`SOFTWARE.md`](SOFTWARE.md) and [`paper/protocol/`](paper/protocol/). Ranking, CV windows, and commitment definitions used in the manuscript live there. License: [MIT](LICENSE). GitHub: https://github.com/liying0128/TAPS
+**Data and software (JCTC / JCIM):** see [`SOFTWARE.md`](SOFTWARE.md). Manuscript protocol/evaluation deposit: https://github.com/liying0128/segment-aware-adaptive-md-eval. License: [MIT](LICENSE). GitHub: https://github.com/liying0128/TAPS
 
-This repository holds **code, MDP templates, manuscript drafts, and method notes**. Production trajectories and checkpoints are not included (they are hundreds of gigabytes locally). See `paper/simulation_paths.md` for where those files live on the lab machines.
+This repository holds **adaptive-sampling code, MDP templates, and method notes**. Production trajectories and checkpoints are not included (they are hundreds of gigabytes locally).
 
 ## Layout
 
@@ -15,7 +15,6 @@ This repository holds **code, MDP templates, manuscript drafts, and method notes
 | `taps-gromacs/` | CLN025 folding (82 ns, Cα-RMSD + Rg, commit ≥ 40 ps) and earlier TAPS / LAST campaigns |
 | `moas-knn/` | kNN-AS (Rovers et al., JCTC 2025) runner and lab-machine queues |
 | `moas-gromacs/` | Earlier CLN025 seven-method campaigns |
-| `paper/` | Manuscript / SI drafts, figures, and n = 3 + ablation metric tables |
 | `paper_outline.md` | Paper outline |
 
 Main-text methods (n = 3): **Random, LAST, Least-counts, kNN-AS, MOAS**. TAPS is a CLN025 supplementary comparison only. Ablation of novelty / boundary / target combinations is n = 1 on AdK and MBP.
@@ -45,9 +44,3 @@ bash taps-gromacs/scripts/run_knn.sh
 
 GROMACS with GPU support and Python 3 (`numpy`) are required. Force field: AMBER99SB-ILDN + TIP3P.
 
-Rebuild figures and Word drafts from finished `history.json` files:
-
-```bash
-python3 paper/make_figures.py
-python3 paper/build_docx.py
-```
