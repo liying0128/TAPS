@@ -2,7 +2,7 @@
 
 This repository contains adaptive-sampling campaign code and GROMACS templates for MOAS / TAPS.
 
-The curated JCIM manuscript deposit (protocol definitions, offline evaluation scripts, representative `.mdp` templates, and compact campaign-level tables) is:
+The curated manuscript deposit (protocol definitions, offline evaluation scripts, representative `.mdp` templates, and compact campaign-level tables) is:
 
 https://github.com/liying0128/segment-aware-adaptive-md-eval
 
