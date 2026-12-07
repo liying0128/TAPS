@@ -2,7 +2,7 @@
 
 Multi-objective adaptive sampling (MOAS) for molecular dynamics, with GROMACS.
 
-**Data and software (JCTC / JCIM):** see [`SOFTWARE.md`](SOFTWARE.md). Manuscript protocol/evaluation deposit: https://github.com/liying0128/segment-aware-adaptive-md-eval. License: [MIT](LICENSE). GitHub: https://github.com/liying0128/TAPS
+**Data and software:** see [`SOFTWARE.md`](SOFTWARE.md). Manuscript protocol/evaluation deposit: https://github.com/liying0128/segment-aware-adaptive-md-eval. License: [MIT](LICENSE). GitHub: https://github.com/liying0128/TAPS
 
 This repository holds **adaptive-sampling code, MDP templates, and method notes**. Production trajectories and checkpoints are not included (they are hundreds of gigabytes locally).
 
